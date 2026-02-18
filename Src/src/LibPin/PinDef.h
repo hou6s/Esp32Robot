@@ -1,0 +1,19 @@
+#ifndef PINDEF_H
+#define PINDEF_H
+
+// Encoder naming convention: PIN_DEF_ENCODER_{SIDE}_{SIGNAL}
+#define PIN_DEF_ENCODER_LEFT_A 11
+#define PIN_DEF_ENCODER_LEFT_B 12
+#define PIN_DEF_ENCODER_RIGHT_A 13
+#define PIN_DEF_ENCODER_RIGHT_B 14
+
+// Motor naming convention: PIN_DEF_MOTOR_{SIDE}_{SIGNAL}
+#define PIN_DEF_MOTOR_LEFT_PWM 36
+#define PIN_DEF_MOTOR_LEFT_DIR1 4
+#define PIN_DEF_MOTOR_LEFT_DIR2 5
+
+#define PIN_DEF_MOTOR_RIGHT_PWM 35
+#define PIN_DEF_MOTOR_RIGHT_DIR1 6
+#define PIN_DEF_MOTOR_RIGHT_DIR2 7
+
+#endif // PINDEF_H
